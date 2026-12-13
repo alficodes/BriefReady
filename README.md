@@ -33,6 +33,7 @@ drafts stay in your browser.
 - [Privacy](#privacy)
 - [Troubleshooting](#troubleshooting)
 - [Known limits](#known-limits)
+- [Team](#team)
 
 ---
 
@@ -296,6 +297,15 @@ download is needed. The config starts the dev server on port 5345.
   warns above 2,000 characters and offers a short code instead.
 - The server rate limit is exact on Cloudflare and best effort on Vercel.
 - English only. Dates follow the browser locale.
+
+## Team
+
+Two people built BriefReady, with an equal share of the work.
+
+| Member | GitHub | Role |
+| --- | --- | --- |
+| Aafiya Kulsum | [@AafiyaKulsum-21](https://github.com/AafiyaKulsum-21) | Team leader. Backend, analysis engine, server routes and tests |
+| Mir Shujath Ali | [@alficodes](https://github.com/alficodes) | Frontend, interface design and the client link pages |
 
 ## License
 
