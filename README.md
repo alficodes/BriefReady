@@ -73,7 +73,7 @@ Git and a terminal are all you need. No database, no account and no `.env` file.
 ### 2. Clone
 
 ```sh
-git clone https://github.com/AafiyaKulsum-21/BriefReady.git
+git clone https://github.com/alficodes/BriefReady.git
 cd BriefReady
 ```
 
